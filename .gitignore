@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+venv/
+
+# Secrets — never commit your real API key
+.env
+taskflow_concierge/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local demo database (regenerates automatically on first run)
+taskflow_concierge/concierge.db
+
+# ADK's local runtime folder — session history, artifacts (auto-created, not source)
+.adk/
+**/.adk/
